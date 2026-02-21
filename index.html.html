@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FrostBlade</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg, #ffffff, #8e44ad); /* white to purple gradient */
+  color:#fff;
+  transition: background 0.5s;
+}
+
+:root{
+  --gradient: linear-gradient(90deg, #9b59b6, #8e44ad); /* violet to purple for text/buttons */
+}
+
+/* NAVBAR */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 10%;
+}
+
+.logo{
+  font-size:26px;
+  font-weight:800;
+  background:var(--gradient);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  transition: transform 0.3s;
+}
+
+.logo:hover{
+  transform: scale(1.05);
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:0 20px;
+}
+
+.hero h1{
+  font-size:60px;
+  font-weight:800;
+  background:var(--gradient);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  transition: transform 0.3s;
+}
+
+.hero h1:hover{
+  transform: scale(1.05);
+}
+
+.hero p{
+  margin-top:15px;
+  font-size:20px;
+  opacity:0.8;
+  color:#fff;
+}
+
+/* SOCIAL BUTTONS */
+.social-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:25px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.social-buttons a{
+  padding:12px 30px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  background: linear-gradient(45deg, #9b59b6, #8e44ad); /* violet to purple buttons */
+  color:white;
+  transition:0.3s;
+}
+
+.social-buttons a:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 25px #8e44ad80;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  opacity:0.6;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Where Every Pixel Tells a Story</div>
+</header>
+
+<section class="hero">
+  <h1>Welcome to FrostBlade</h1>
+  <p>• Make sure to check out my social handles •</p>
+
+  <div class="social-buttons">
+    <a href="https://youtube.com/@frosty_bhaiya?si=6GHkMvigXLUl_ixb" target="_blank">YouTube</a>
+    <a href="https://www.instagram.com/frosty_bhaiya/" target="_blank">Instagram</a>
+    <a href="https://discord.gg/DAvqxV2Y" target="_blank">Discord</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Frosty Bhaiya
+</footer>
+
+</body>
+</html>
